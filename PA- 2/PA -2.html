@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A visual demonstration of the CSS block, inline, and inline-block display values.">
+    <title>CSS Display Values | Website Menu Style</title>
+    <link rel="stylesheet" href="PA -2.css">
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <p class="eyebrow">CSS fundamentals</p>
+            <h1>Website Menu Style</h1>
+            <p class="intro">See how the <code>display</code> property changes the way menu items are arranged.</p>
+        </header>
+
+        <section class="examples" aria-label="CSS display examples">
+            <article class="example">
+                <div class="example-heading">
+                    <span class="example-number" aria-hidden="true">01</span>
+                    <div>
+                        <h2>Display: block</h2>
+                        <p>Each item starts on a new line and fills the available width.</p>
+                    </div>
+                </div>
+                <nav class="menu block" aria-label="Block menu example">
+                    <span>Home</span>
+                    <span>About</span>
+                    <span>Contact</span>
+                </nav>
+            </article>
+
+            <article class="example">
+                <div class="example-heading">
+                    <span class="example-number" aria-hidden="true">02</span>
+                    <div>
+                        <h2>Display: inline</h2>
+                        <p>Items sit on the same line and flow with the surrounding text.</p>
+                    </div>
+                </div>
+                <nav class="menu inline" aria-label="Inline menu example">
+                    <span>Home</span>
+                    <span>About</span>
+                    <span>Contact</span>
+                </nav>
+            </article>
+
+            <article class="example">
+                <div class="example-heading">
+                    <span class="example-number" aria-hidden="true">03</span>
+                    <div>
+                        <h2>Display: inline-block</h2>
+                        <p>Items stay on one line while accepting width, height, and spacing.</p>
+                    </div>
+                </div>
+                <nav class="menu inline-block" aria-label="Inline-block menu example">
+                    <span>Home</span>
+                    <span>About</span>
+                    <span>Contact</span>
+                </nav>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
